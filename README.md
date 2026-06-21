@@ -1,1 +1,3 @@
-# Signal-analysis-and-processing-EXP-2
+# 信号分析与处理实验二
+
+这是哈尔滨工业大学（深圳）2026春季学期信号实验二的代码
